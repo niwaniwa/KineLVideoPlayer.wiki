@@ -28,10 +28,12 @@
 > > > > > > KVP MainUI proto 2021 (試作したUI)
 
 ## Prefab説明
-### KineLVP Playlist
+各PrefabはInternal内の```KVP System.prefab```に依存します。このPrefabが一つの場合は自動的に設定されますが、複数のプレイヤーが存在する場合は自身で設定する必要があります。
+### - KineLVP Playlist
 プレイリストPrefab。旧バージョンのプレイリストの代替です。詳しくは「プレイリストについて」をお読みください。
 
-### KineLVP Playlist(tab)
+### - KineLVP Playlist(tab)
 複数プレイリストをまとめてあるPrefab。旧バージョンの煩雑な設定を改善しました。
 
-### KineLVP QueuePlaylist
+### - KineLVP QueuePlaylist
+プレイヤーがゲーム内でURLを入力して動画を追加できるリストを追加します。
