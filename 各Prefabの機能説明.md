@@ -1,4 +1,4 @@
-# 階層構造
+## 階層構造
 
  Kinel
  > VideoPlayer
@@ -26,3 +26,12 @@
 > > > > > > KVP System (ビデオプレイヤーのコアシステム部分)
 > > > > > > 
 > > > > > > KVP MainUI proto 2021 (試作したUI)
+
+## Prefab説明
+### KineLVP Playlist
+プレイリストPrefab。旧バージョンのプレイリストの代替です。詳しくは「プレイリストについて」をお読みください。
+
+### KineLVP Playlist(tab)
+複数プレイリストをまとめてあるPrefab。旧バージョンの煩雑な設定を改善しました。
+
+### KineLVP QueuePlaylist
