@@ -17,9 +17,13 @@
  > > > >
  > > > > KineLVP QueuePlaylist.prefab (プレイリストプレハブ)
  > > > >
- > > > > KineLVP Screen.prefab (プレイリストプレハブ)
+ > > > > KineLVP Screen.prefab (スクリーンプレハブ)
  > > > >
- > > > > KineLVP UI Main.prefab (プレイリストプレハブ)
+ > > > > KineLVP UI Main.prefab (UIプレハブ)
+ > > > >
+ > > > > KineLVP Screen Debug.prefab (スクリーン用プレハブ)
+ > > > >
+ > > > > KineLVP Video History.prefab (プレイリストプレハブ)
  > > > >
 > > > > > Internal (内部システム用)
 > > > > >
@@ -37,3 +41,13 @@
 
 ### - KineLVP QueuePlaylist
 プレイヤーがゲーム内でURLを入力して動画を追加できるリストを追加します。
+
+### - KineLVP Video History
+プレイヤーが対象の動画プレイヤーにて再生した動画を記録します。
+
+### - KineLVP Screen Debug
+Screen向けの設定を提供します。
+- ミラー内で反転するか
+- スクリーンを反転するか
+- 透明度
+- 黒さ
