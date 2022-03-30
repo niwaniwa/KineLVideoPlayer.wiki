@@ -7,7 +7,7 @@
  > >
  > > Prefab
  > > > 2.0.0
- > > > > Prototype　(開発中のぷれふぁぶ等)
+ > > > > Prototype　(開発中のプレハブ等)
  > > > >
  > > > > UIComponents (UI様のプレハヌ)
  > > > >
