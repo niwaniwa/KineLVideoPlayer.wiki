@@ -9,7 +9,7 @@
  > > > 2.0.0
  > > > > Prototype　(開発中のプレハブ等)
  > > > >
- > > > > UIComponents (UI様のプレハヌ)
+ > > > > UIComponents (UI用のプレハブ)
  > > > >
  > > > > KineLVP Playlist.prefab (プレイリストプレハブ)
  > > > >
@@ -32,18 +32,30 @@
 > > > > > > KVP MainUI proto 2021 (試作したUI)
 
 ## Prefab説明
-各PrefabはInternal内の```KVP System.prefab```に依存します。このPrefabが一つの場合は自動的に設定されますが、複数のプレイヤーが存在する場合は自身で設定する必要があります。
-### - KineLVP Playlist
+各PrefabはInternal内の```KVP System.prefab```に**依存します**。このPrefabが一つの場合は自動的に設定されますが、複数のプレイヤーが存在する場合は自身で設定する必要があります。
+
+***
+
+### ・KineLVP Playlist
 プレイリストPrefab。旧バージョンのプレイリストの代替です。詳しくは「プレイリストについて」をお読みください。
 
-### - KineLVP Playlist(tab)
+
+***
+
+### ・KineLVP Playlist(tab)
 複数プレイリストをまとめてあるPrefab。旧バージョンの煩雑な設定を改善しました。
 
-### - KineLVP QueuePlaylist
+***
+
+### ・KineLVP QueuePlaylist
 プレイヤーがゲーム内でURLを入力して動画を追加できるリストを追加します。
 
-### - KineLVP Video History
+置くだけで設定完了です！
+
+***
+
+### ・KineLVP Video History
 プレイヤーが対象の動画プレイヤーにて再生した動画を記録します。
 
-### - KineLVP Screen Debug
-Screen向けの設定を提供します。
+
+***
