@@ -5,5 +5,10 @@ Home
 - [各Prefabの機能説明](https://github.com/niwaniwa/KineLVideoPlayer/wiki/%E5%90%84Prefab%E3%81%AE%E6%A9%9F%E8%83%BD%E8%AA%AC%E6%98%8E)
 - [プレイリストについて](https://github.com/niwaniwa/KineLVideoPlayer/wiki/%E3%83%97%E3%83%AC%E3%82%A4%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
   - [プレイリスト(tab)について](https://github.com/niwaniwa/KineLVideoPlayer/wiki/Playlist(Tab)%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+
+## 更新履歴等
+- ["更新不具合情報"]()
+  - ["v2.0.0からv2.0.1への移行に際して"](https://github.com/niwaniwa/KineLVideoPlayer/wiki/v2.0.0%E3%81%8B%E3%82%89v2.0.1%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E9%9A%9B%E3%81%97%E3%81%A6)
+
 ## 開発者向け
 - [呼び出されるイベント一覧](https://github.com/niwaniwa/KineLVideoPlayer/wiki/%E5%91%BC%E3%81%B3%E5%87%BA%E3%81%95%E3%82%8C%E3%82%8B%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E4%B8%80%E8%A6%A7)
