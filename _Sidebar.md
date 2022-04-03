@@ -7,7 +7,7 @@ Home
   - [プレイリスト(tab)について](https://github.com/niwaniwa/KineLVideoPlayer/wiki/Playlist(Tab)%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 ## 更新履歴等
-- [更新不具合情報]()
+- [更新情報](https://github.com/niwaniwa/KineLVideoPlayer/wiki/%E6%9B%B4%E6%96%B0%E6%83%85%E5%A0%B1)
   - [v2.0.0からv2.0.1への移行に際して](https://github.com/niwaniwa/KineLVideoPlayer/wiki/v2.0.0%E3%81%8B%E3%82%89v2.0.1%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%81%AB%E9%9A%9B%E3%81%97%E3%81%A6)
 
 ## 開発者向け
